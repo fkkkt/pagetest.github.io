@@ -1,0 +1,81 @@
+# ===========================================================
+# Chirpy 主题配置 — fkkkt.github.io
+# ===========================================================
+
+theme: jekyll-theme-chirpy
+
+lang: zh-CN
+title: fkkkt
+tagline: 全栈开发者
+description: "fkkkt 的个人网站 — 项目作品集与技术博客"
+url: "https://fkkkt.github.io"
+baseurl: ""
+github_repo: fkkkt/fkkkt.github.io
+
+# 头像（可选）
+# avatar: "/assets/img/avatar.png"
+
+timezone: Asia/Shanghai
+
+# ===========================================================
+# 分页（标准 jekyll-paginate，不能用 v2 格式）
+# ===========================================================
+paginate: 10
+
+# ===========================================================
+# 默认布局
+# ===========================================================
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      comments: false
+      toc: true
+  - scope:
+      path: _tabs
+    values:
+      layout: page
+
+# ===========================================================
+# 评论（先关闭，以后可以开）
+# ===========================================================
+comments:
+  active: false
+
+# ===========================================================
+# 构建
+# ===========================================================
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+permalink: /posts/:title/
+
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-include-cache
+  - jekyll-seo-tag
+
+whitelist:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-include-cache
+  - jekyll-seo-tag
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - ".jekyll-cache"
+  - "Gemfile"
+  - "Gemfile.lock"
+  - "node_modules"
+  - "package.json"
+  - "package-lock.json"
+  - "vendor"
+  - "tools"
+  - "README.md"

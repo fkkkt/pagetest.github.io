@@ -1,0 +1,19 @@
+# 社交链接 — 显示在网站底部
+
+- type: github
+  icon: "fab fa-github"
+
+- type: email
+  icon: "fas fa-envelope"
+  noblank: true
+
+# - type: twitter
+#   icon: "fa-brands fa-x-twitter"
+
+# - type: linkedin
+#   icon: "fab fa-linkedin"
+#   url: "https://linkedin.com/in/你的ID"
+
+# - type: rss
+#   icon: "fas fa-rss"
+#   noblank: true
