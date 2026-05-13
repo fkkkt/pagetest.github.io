@@ -1,30 +1,29 @@
-# ===========================================================
-# Chirpy 主题配置 — fkkkt.github.io
-# ===========================================================
-
 theme: jekyll-theme-chirpy
 
 lang: zh-CN
+timezone: Asia/Shanghai
+
 title: fkkkt
 tagline: 全栈开发者
 description: "fkkkt 的个人网站 — 项目作品集与技术博客"
+
 url: "https://fkkkt.github.io"
 baseurl: ""
-github_repo: fkkkt/fkkkt.github.io
 
-# 头像（可选）
-# avatar: "/assets/img/avatar.png"
+github:
+  username: fkkkt
 
-timezone: Asia/Shanghai
+social:
+  name: fkkkt
+  links:
+    - https://github.com/fkkkt
 
-# ===========================================================
-# 分页（标准 jekyll-paginate，不能用 v2 格式）
-# ===========================================================
+# avatar: /assets/img/avatar.png
+
+theme_mode: # [light | dark]
+
 paginate: 10
 
-# ===========================================================
-# 默认布局
-# ===========================================================
 defaults:
   - scope:
       path: ""
@@ -38,22 +37,11 @@ defaults:
     values:
       layout: page
 
-# ===========================================================
-# 评论（先关闭，以后可以开）
-# ===========================================================
 comments:
   active: false
 
-# ===========================================================
-# 构建
-# ===========================================================
 markdown: kramdown
 highlighter: rouge
-kramdown:
-  input: GFM
-  syntax_highlighter: rouge
-
-permalink: /posts/:title/
 
 plugins:
   - jekyll-paginate
@@ -74,8 +62,6 @@ exclude:
   - "Gemfile"
   - "Gemfile.lock"
   - "node_modules"
-  - "package.json"
-  - "package-lock.json"
   - "vendor"
   - "tools"
   - "README.md"
