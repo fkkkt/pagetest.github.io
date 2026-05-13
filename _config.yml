@@ -1,0 +1,138 @@
+# ===========================================================
+# 站点核心配置
+# ===========================================================
+lang: zh-CN
+title: fkkkt
+tagline: 全栈开发者
+description: >-
+  fkkkt 的个人网站 — 项目作品集与技术博客
+url: "https://fkkkt.github.io"
+baseurl: ""
+github_repo: fkkkt/fkkkt.github.io
+
+# ===========================================================
+# 网站头像 & 页脚
+# ===========================================================
+# avatar: "/assets/img/avatar.png"
+
+# ===========================================================
+# 时间格式
+# ===========================================================
+timezone: Asia/Shanghai
+date_format:
+  tooltip: "%Y-%m-%d"
+  post: "%Y-%m-%d"
+
+# ===========================================================
+# 分页
+# ===========================================================
+pagination:
+  enabled: true
+  per_page: 10
+  permalink: "/page:num/"
+  title: ":title - page :num"
+  sort_reverse: true
+
+# ===========================================================
+# 默认前言
+# ===========================================================
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      comments: false
+      toc: true
+      media_subpath: /assets/img/posts/
+  - scope:
+      path: _tabs
+    values:
+      layout: page
+
+# ===========================================================
+# 主题
+# ===========================================================
+theme: jekyll-theme-chirpy
+
+# ===========================================================
+# 网站验证（可选）
+# ===========================================================
+webmaster_verifications:
+  google:
+  bing:
+  yandex:
+
+# ===========================================================
+# 分析统计
+# ===========================================================
+analytics:
+  google:
+    id: # G-XXXXXXXXXX
+
+# ===========================================================
+# 评论（推荐 giscus）
+# ===========================================================
+comments:
+  active: # giscus
+  giscus:
+    repo: # fkkkt/fkkkt.github.io
+    repo_id:
+    category:
+    category_id:
+    mapping: pathname
+    strict: 0
+    input_position: bottom
+    lang: zh-CN
+
+# ===========================================================
+# PWA / 通知
+# ===========================================================
+pwa:
+  enabled: true
+  cache:
+    enabled: true
+
+paginate: 10
+
+# ===========================================================
+# 构建
+# ===========================================================
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+permalink: /posts/:title/
+
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-include-cache
+  - jekyll-seo-tag
+  - jekyll-archives
+  - jekyll-redirect-from
+
+whitelist:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-include-cache
+  - jekyll-seo-tag
+  - jekyll-archives
+  - jekyll-redirect-from
+
+# ===========================================================
+# 排除文件
+# ===========================================================
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - ".jekyll-cache"
+  - "Gemfile"
+  - "Gemfile.lock"
+  - "node_modules"
+  - "package.json"
+  - "package-lock.json"
+  - "vendor"
+  - "tools"

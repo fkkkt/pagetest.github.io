@@ -1,0 +1,16 @@
+# 文章分享按钮
+
+- platform: Twitter
+  href: "https://twitter.com/intent/tweet?text=TITLE&url=URL"
+
+- platform: Facebook
+  href: "https://www.facebook.com/sharer/sharer.php?title=TITLE&u=URL"
+
+- platform: Telegram
+  href: "https://t.me/share/url?url=URL&text=TITLE"
+
+- platform: Weibo
+  href: "https://service.weibo.com/share/share.php?title=TITLE&url=URL"
+
+- platform: LinkedIn
+  href: "https://www.linkedin.com/sharing/share-offsite/?url=URL"
